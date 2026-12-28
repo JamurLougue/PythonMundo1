@@ -1,0 +1,20 @@
+frase = 'Curso em Video Python'
+frase1 = ' Teste de join'
+print (frase [9])
+print (frase [9:])
+print (frase [9:21:2])
+print (frase [:5])
+print (frase [15:])
+print (frase [9::3])
+print (len(frase)) #conta os caracteres da frase
+print (frase.count('o',0,13))
+print (frase.find("deo"))
+print (frase.find("Android"))
+print ('Curso' in frase)
+print (frase.replace('Python','Android'))
+print (frase.upper())
+print (frase.lower())
+print (frase.capitalize())
+print (frase.title())
+print (frase.split())
+print('-'.join(frase+frase1))

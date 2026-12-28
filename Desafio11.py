@@ -1,0 +1,5 @@
+larg = float(input('Digite a largura da parede: '))
+alt = float(input('Digite a altura da parede: '))
+area = float(larg*alt)
+tinta = float(area/2)
+print('Voce precisará {} litros para pintar a parede com a area total de {}m²'.format(tinta,area))
