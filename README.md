@@ -1,2 +1,2 @@
 # PythonMundo1
-Conclusão curso em video Mundo 1 Python
+Conclusão Curso em Video Mundo 1 Python, com o Professor Gustavo Guanabara.
