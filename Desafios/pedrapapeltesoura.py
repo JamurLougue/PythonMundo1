@@ -9,7 +9,10 @@ sleep(3)
 lista = ['Pedra','Papel','Tesoura']
 computador = random.choice(lista)
 
-if escolha == computador:
+if escolha not in lista:
+    print('Opção inválida! {} não faz parte do jogo. Tente Pedra, Papel ou Tesoura.'.format(escolha))
+
+elif escolha == computador:
     print('Empate! Ambos escolheram {}.'.format(escolha))
 
 elif (escolha == 'Pedra' and computador == 'Tesoura') or \
